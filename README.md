@@ -54,6 +54,12 @@ Pour l'ouvrir : **Réglages Système → Confidentialité et sécurité**, desce
 </details>
 
 <details>
+<summary><b>Pourquoi Google affiche-t-il un avertissement à la connexion ?</b></summary>
+
+C'est normal pour l'instant : Google n'a pas encore validé BlackBird. Cliquez sur **Paramètres avancés**, puis sur **Accéder à BlackBird (non sécurisé)**.
+</details>
+
+<details>
 <summary><b>Quels comptes puis-je ajouter ?</b></summary>
 
 Gmail et Google Workspace, Outlook.com et Microsoft 365, Yahoo, et tout compte IMAP : Orange, Free, SFR, iCloud, votre domaine…
