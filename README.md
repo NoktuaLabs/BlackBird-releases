@@ -1,4 +1,4 @@
-<p align="center"><img src="images/hero.png" alt="BlackBird : tous vos comptes de messagerie dans une seule boîte, vos messages restent sur votre Mac." width="100%"></p>
+<p align="center"><img src="images/hero.png" alt="BlackBird : tous vos comptes de messagerie dans une seule boîte, et une recherche qui retrouve le bon message." width="100%"></p>
 
 <p align="center">
   <a href="https://github.com/NoktuaLabs/BlackBird-releases/releases/latest"><img src="images/bouton-telecharger.png" alt="Télécharger BlackBird pour macOS" width="300"></a><br>
@@ -11,20 +11,44 @@
 
 BlackBird réunit vos comptes Gmail, Outlook, Yahoo, Orange, iCloud ou de votre domaine dans une seule boîte. Vos messages sont gardés sur votre Mac : vous les lisez et les cherchez même hors connexion. Pas de compte BlackBird, pas de serveur.
 
-## Ce qu'il sait faire
+## La recherche
+
+Vous savez que ce message existe, mais pas où il est. BlackBird a été créé pour ça : retrouver un message précis, même ancien, dans tous vos comptes à la fois.
+
+<p align="center"><img src="images/recherche.png" alt="Recherche du mot « devis » avec un PDF joint, sauf les messages de Julien : les résultats à gauche, le message trouvé à droite" width="100%"></p>
+
+Commencez par un mot ou un nom, puis précisez : une pièce jointe, une période, une étiquette. S'il reste trop de résultats, écartez ce qui gêne, par exemple un expéditeur trop bavard.
+
+- **Critères combinés** : expéditeur, destinataire, objet, pièce jointe, date, étiquette, non lu, suivi.
+- **Exclusions** : « Sauf de », « Sauf objet », « Sauf étiquette ».
+- **Une personne, toutes ses adresses** : vous cherchez un nom, BlackBird trouve aussi les messages de ses autres adresses.
+- **Le message, pas la conversation** : le résultat ouvre le bon message dans l'échange, avec les mots trouvés surlignés.
+- **Texte des pièces jointes** : en option, BlackBird cherche aussi dans les documents reçus.
+- **Sur votre Mac** : la réponse est immédiate, même hors connexion.
+
+Tout se choisit d'un clic. Si vous préférez le clavier, quelques mots suffisent :
+
+- Les PDF envoyés par Claire Martin : `de:"Claire Martin" pj:pdf`
+- « devis », sauf dans les messages de Julien : `devis -de:julien`
+
+## Ce qu'il sait faire aussi
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="images/atout-recherche.png" alt="Recherche avec les critères De et Pièce jointe"><br><b>Une recherche instantanée</b><br>Expéditeur, destinataire, pièce jointe, date, étiquette : vous combinez les critères, et la réponse vient de votre Mac, même hors connexion.</td>
-<td width="50%" valign="top"><img src="images/atout-etiquettes.png" alt="Messages étiquetés automatiquement, bandeau Annuler"><br><b>Des étiquettes qui se posent seules</b><br>Un nouveau message reprend l'étiquette de son fil ou de son expéditeur. Quand c'est moins net, BlackBird la propose et vous décidez.</td>
+<td width="50%" valign="top"><img src="images/atout-etiquettes.png" alt="Liste de messages avec leurs étiquettes"><br><b>Étiquettes automatiques</b><br>Un nouveau message reprend l'étiquette de son fil ou de son expéditeur. Quand c'est moins net, BlackBird la propose et vous décidez.</td>
+<td width="50%" valign="top"><img src="images/atout-resume.png" alt="Message avec son résumé, une échéance et une question repérées"><br><b>Résumés des messages, faits sur votre Mac</b><br>Un résumé en une ligne, les dates et les questions repérées. Tout est calculé sur votre Mac : aucun message n'est envoyé ailleurs.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/atout-resume.png" alt="Message avec son résumé et une date soulignée"><br><b>Des résumés rédigés sur votre Mac</b><br>Un résumé en une ligne, les dates et les questions repérées. Tout est calculé sur votre Mac : aucun message n'est envoyé ailleurs.</td>
-<td width="50%" valign="top"><img src="images/atout-mises-a-jour.png" alt="Fenêtre « BlackBird 1.1 est disponible »"><br><b>Des mises à jour contrôlées</b><br>BlackBird vous prévient quand une version sort et l'installe à votre demande, après avoir vérifié sa signature.</td>
+<td width="50%" valign="top"><img src="images/atout-redaction.png" alt="Fenêtre de rédaction avec plusieurs onglets"><br><b>Rédaction dans une fenêtre à part</b><br>Vous écrivez dans une fenêtre séparée, avec un onglet par message.</td>
+<td width="50%" valign="top"><img src="images/atout-agenda.png" alt="Invitation avec la journée concernée et un rendez-vous en conflit"><br><b>Agenda sous les invitations</b><br>Sous une invitation, vous voyez votre journée et les rendez-vous en conflit, en rouge.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="images/atout-smime.png" alt="Message portant la mention « Signé par »"><br><b>Messages signés et chiffrés (S/MIME)</b><br>BlackBird vérifie les signatures, ouvre les messages chiffrés, et peut signer et chiffrer vos envois.</td>
+<td width="50%" valign="top"><img src="images/atout-liens.png" alt="Message avec un bandeau d'alerte sur un lien trompeur"><br><b>Alerte sur les liens trompeurs</b><br>Quand un lien ne mène pas à l'adresse affichée, BlackBird montre la vraie et demande confirmation avant d'ouvrir.</td>
 </tr>
 </table>
 
-Et aussi : règles de tri, gestes annulables (⌘Z), images distantes et pixels espions bloqués, désabonnement en un clic, notifications par compte et moments calmes, signatures, modèles, réponses aux invitations, thème clair ou sombre.
+Et aussi : règles de tri, profils, messages remis à plus tard, gestes annulables (⌘Z), images distantes et pixels espions bloqués, désabonnement en un clic, notifications par compte et moments calmes, signatures, modèles, répondeur d'absence, photos des expéditeurs, vue scindée en plein écran, taille du texte réglable, thème clair ou sombre.
 
 ## Installer
 
